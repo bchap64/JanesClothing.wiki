@@ -67,6 +67,6 @@ To update a product:
 
 ***
 ## License
-The application of the program
+The application of the program is licensed under Apache Version 2.0 which can be viewed here [Here](https://github.com/bchap64/JanesClothing/blob/master/LICENSE).
 
 
